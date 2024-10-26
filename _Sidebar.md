@@ -11,5 +11,5 @@
 #### Iteración 2
 
 * [Lanzamiento de la iteración 2](Enunciado-del-proyecto)
-* [Retrospectiva ESTRELLA DE MAR - Iteración 2](Retrospectiva)
-* [Presentación Final](Video)
+* [Retrospectiva ESTRELLA DE MAR - Iteración 2](https://github.com/edwin15torres/MISW-4104-Web-202212_Equipo14/issues/5)
+* [Presentación Final](https://www.youtube.com/watch?v=9OCv3YUga_w)
