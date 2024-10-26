@@ -1,8 +1,8 @@
 #### Contexto del proyecto
 * [Descripción del proyecto y Modelo Conceptual](https://github.com/edwin15torres/MISW-4104-Web-202212_Equipo14/issues/2)
 
-#### Kanban
-* kanban(https://github.com/edwin15torres/MISW-4104-Web-202212_Equipo14/projects?query=is%3Aopen)
+#### Planeación
+* [Tablero](https://github.com/edwin15torres/MISW-4104-Web-202212_Equipo14/projects?query=is%3Aopen)
 
 #### Iteración 1
 * [Lanzamiento de la iteración 1](https://github.com/edwin15torres/MISW-4104-Web-202212_Equipo14/issues/3)
