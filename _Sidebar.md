@@ -4,7 +4,7 @@
 #### Iteración 1
 * [Lanzamiento de la iteración 1](https://github.com/edwin15torres/MISW-4104-Web-202212_Equipo14/issues/3)
 * [Historia de Usuario](https://github.com/edwin15torres/MISW-4104-Web-202212_Equipo14/blob/master/README.md)
-* [Prototipo de la página principal de la aplicación)
+* [Prototipo de la página principal](https://github.com/edwin15torres/MISW-4104-Web-202212_Equipo14/issues/4)
 * [Retrospectiva DAKI - Iteración 1](Retrospectiva)
 
 ***
