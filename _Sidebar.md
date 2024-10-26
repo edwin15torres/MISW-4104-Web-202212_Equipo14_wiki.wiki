@@ -2,7 +2,7 @@
 * [Descripción del proyecto y Modelo Conceptual](https://github.com/edwin15torres/MISW-4104-Web-202212_Equipo14/issues/2)
 
 #### Iteración 1
-* [Lanzamiento de la iteración 1](Enunciado-del-proyecto)
+* [Lanzamiento de la iteración 1](https://github.com/edwin15torres/MISW-4104-Web-202212_Equipo14/issues/3)
 * [Historia de Usuario](https://github.com/edwin15torres/MISW-4104-Web-202212_Equipo14/blob/master/README.md)
 * [Prototipo de la página principal de la aplicación)
 * [Retrospectiva DAKI - Iteración 1](Retrospectiva)
