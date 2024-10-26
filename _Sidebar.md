@@ -1,3 +1,6 @@
+#### Contexto del proyecto
+* [Descripción del proyecto y Modelo Conceptual](https://github.com/edwin15torres/MISW-4104-Web-202212_Equipo14/issues/2)
+
 #### Iteración 1
 * [Lanzamiento de la iteración 1](Enunciado-del-proyecto)
 * [Historia de Usuario](https://github.com/edwin15torres/MISW-4104-Web-202212_Equipo14/blob/master/README.md)
